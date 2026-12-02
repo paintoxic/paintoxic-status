@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-25T00:19:11.000Z",
+  "updatedAt": "2026-12-02T13:30:33.849Z",
   "characters": [
     {
       "key": "us/ragnaros/paintóxic",
@@ -10,15 +10,15 @@
       "className": "Paladin",
       "spec": "Holy",
       "thumbnailUrl": "https://render.worldofwarcraft.com/us/character/ragnaros/182/136805814-avatar.jpg?alt=/wow/static/images/2d/avatar/10-1.jpg",
-      "profileUrl": "https://raider.io/characters/us/ragnaros/Paintóxic",
-      "score": 3187,
-      "itemLevel": 324.75,
+      "profileUrl": "https://raiderio.com/characters/us/ragnaros/Paintóxic",
+      "score": 3206.1,
+      "itemLevel": 325,
       "lastRun": {
-        "dungeon": "Ruby Life Pools",
-        "level": 14,
+        "dungeon": "Den of Nalorakk",
+        "level": 15,
         "upgrades": 1,
-        "completedAt": "2026-11-21T03:19:48.000Z",
-        "url": "https://raider.io/mythic-plus-runs/season-mn-2/26144398-14-ruby-life-pools"
+        "completedAt": "2026-11-26T15:54:01.000Z",
+        "url": "https://raiderio.com/mythic-plus-runs/season-mn-2/26507053-15-den-of-nalorakk"
       }
     },
     {
@@ -30,7 +30,7 @@
       "className": "Monk",
       "spec": "Mistweaver",
       "thumbnailUrl": "https://render.worldofwarcraft.com/us/character/quelthalas/131/155335043-avatar.jpg?alt=/wow/static/images/2d/avatar/4-1.jpg",
-      "profileUrl": "https://raider.io/characters/us/quelthalas/Belathil",
+      "profileUrl": "https://raiderio.com/characters/us/quelthalas/Belathil",
       "score": 486.4,
       "itemLevel": 294,
       "lastRun": {
@@ -38,39 +38,11 @@
         "level": 7,
         "upgrades": 1,
         "completedAt": "2026-08-20T04:21:55.000Z",
-        "url": "https://raider.io/mythic-plus-runs/season-mn-2/537219-7-ruby-life-pools"
+        "url": "https://raiderio.com/mythic-plus-runs/season-mn-2/537219-7-ruby-life-pools"
       }
     }
   ],
   "contributions": [
-    {
-      "date": "2026-08-28",
-      "count": 0
-    },
-    {
-      "date": "2026-08-29",
-      "count": 3
-    },
-    {
-      "date": "2026-08-30",
-      "count": 0
-    },
-    {
-      "date": "2026-08-31",
-      "count": 0
-    },
-    {
-      "date": "2026-09-01",
-      "count": 12
-    },
-    {
-      "date": "2026-09-02",
-      "count": 0
-    },
-    {
-      "date": "2026-09-03",
-      "count": 0
-    },
     {
       "date": "2026-09-04",
       "count": 12
@@ -397,15 +369,43 @@
     },
     {
       "date": "2026-11-24",
-      "count": 3
+      "count": 7
     },
     {
       "date": "2026-11-25",
+      "count": 0
+    },
+    {
+      "date": "2026-11-26",
+      "count": 0
+    },
+    {
+      "date": "2026-11-27",
+      "count": 0
+    },
+    {
+      "date": "2026-11-28",
+      "count": 0
+    },
+    {
+      "date": "2026-11-29",
+      "count": 0
+    },
+    {
+      "date": "2026-11-30",
+      "count": 0
+    },
+    {
+      "date": "2026-12-01",
+      "count": 0
+    },
+    {
+      "date": "2026-12-02",
       "count": 0
     }
   ],
   "stats": {
     "publicRepos": 10,
-    "yearContributions": 2519
+    "yearContributions": 2520
   }
 }
